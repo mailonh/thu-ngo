@@ -1,0 +1,15 @@
+{
+  "name": "gui-em-letter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lá thư riêng với mật khẩu, trái tim hồng và nội dung hiện khi cuộn.",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/dev.mjs",
+    "test": "node --test tests/auth.test.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {"wrangler": "^4.0.0"}
+}
